@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jobs With Mujahid – Gulf Jobs, Direct From Company Sites</title>
+<style>
+:root{--bg:#f6f3ec;--card:#fff;--ink:#1c2a24;--mut:#6b7872;--line:#e4dfd3;--g:#0f3d2e;--g2:#1d6a4f;--gold:#d59b35;--warn:#fff1d6;--warnt:#8a5a00}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#18231e;--ink:#eaf1ed;--mut:#9aaaa2;--line:#2a3932;--g:#0a2a1f;--warn:#3a2d10;--warnt:#f0c26b}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;padding-bottom:env(safe-area-inset-bottom,0)}
+.wrap{max-width:900px;margin:auto;padding:0 14px}
+header{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;padding:calc(22px + env(safe-area-inset-top,0px)) 0 20px}
+h1{margin:0;font-size:24px;letter-spacing:.3px}header p{margin:4px 0 12px;opacity:.85;font-size:14px}
+.upd{display:inline-block;background:#ffffff22;border-radius:20px;padding:5px 12px;font-size:12px}
+.stats{display:flex;gap:18px;margin-top:14px;font-size:13px}.stats b{display:block;font-size:20px;color:var(--gold)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;margin-bottom:8px}.tab{flex:1;border:0;border-radius:10px;padding:10px 4px;font-weight:700;font-size:13px;background:var(--card);color:var(--mut);border:1px solid var(--line)}
+.tab.on{background:var(--g);color:#fff;border-color:var(--g)}
+input[type=search]{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;align-items:center}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font-size:12px}
+.chip.z{opacity:.5}.chip.on{background:var(--gold);border-color:var(--gold);color:#1c2a24;font-weight:700}
+label.t{font-size:12px;color:var(--mut);display:flex;gap:6px;align-items:center;white-space:nowrap}
+.list{display:grid;gap:10px;padding:14px 0 30px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:8px}
+.top{display:flex;gap:12px}.logo{flex:0 0 42px;height:42px;border-radius:11px;background:var(--g);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:13px}
+.job h3{margin:0;font-size:16px;line-height:1.25}.co{font-size:13px;color:var(--mut)}
+.loc{font-size:13px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:11px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--mut)}
+.only{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.5px;background:var(--warn);color:var(--warnt);border-radius:6px;padding:4px 9px;width:fit-content}
+.apply{display:block;text-align:center;text-decoration:none;background:var(--g);color:#fff;font-weight:700;border-radius:10px;padding:11px;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 0 30px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:var(--ink);font-size:14px;font-weight:700}
+.box small{display:block;color:var(--mut);font-weight:400;margin-top:4px}.box.z{opacity:.5}
+.empty,.demo{padding:16px;border:1px dashed var(--line);border-radius:12px;color:var(--mut);font-size:13px;margin:14px 0}
+.demo{background:var(--warn);color:var(--warnt);border-style:solid}
+footer{font-size:12px;color:var(--mut);padding:0 0 30px}
+@media(min-width:720px){.list{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header><div class="wrap"><h1>JOBS WITH MUJAHID</h1><p>Gulf jobs, collected from official company career pages</p>
+<span class="upd" id="upd">Loading…</span><div class="stats" id="stats"></div></div></header>
+<div class="bar"><div class="wrap">
+<div class="tabs"><button class="tab on" data-v="jobs">All Jobs</button><button class="tab" data-v="cats">Categories</button><button class="tab" data-v="cos">Companies</button></div>
+<input type="search" id="q" placeholder="Search job, company or city…">
+<div class="chips" id="chips"></div></div></div>
+<main class="wrap"><div class="demo" id="demo" hidden>Preview mode: showing sample jobs because jobs.json was not found next to this page.</div><div id="out"></div>
+<footer>Last checked times are shown at the top. Positions can close at any time, so please re-check on the company site before applying. Apply buttons open the original employer posting.</footer></main>
+<script>
+const CATS=["Heavy Equipment Operators", "Drivers (All Vehicles)", "Riggers & Lifting", "Mechanics & Equipment Maintenance", "Electricians & Instrument Technicians", "Welders, Fitters & Fabricators", "Scaffolding, Painting & Insulation", "Shutdown & Industrial Services", "Drilling & Well Operations", "Construction Trades", "General Labour & Helpers", "Foremen & Supervisors", "HSE & Safety", "QA/QC & Inspection", "Engineers", "Planning, Cost & Quantity Surveying", "Surveying", "Geology & Mining Specialists", "Design, Drafting & BIM", "Document Control & Administration", "HR & Training", "Finance & Accounting", "Procurement, Warehouse & Storekeeping", "Logistics & Fleet", "IT & Digital", "Sales, Marketing & Business Development", "Management", "Camp, Catering & Facility Services", "Hospitality, Tourism & Marine", "Education & Teaching", "Legal, Compliance & Governance", "Medical & Healthcare", "Security", "Other Professions"];
+const SAMPLE={"updated": "2026-12-17T00:00:00+03:00", "jobs": [{"id": 0, "title": "Wheel Loader", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#"}, {"id": 1, "title": "Excavator Operator", "company": "EPSA", "city": "Turaif", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 5, "only": "", "apply_url": "#"}, {"id": 2, "title": "Grader Operator", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#"}, {"id": 3, "title": "Crane Operator", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 0, "only": "", "apply_url": "#"}, {"id": 4, "title": "Fuel Truck Driver", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Drivers (All Vehicles)", "min_exp": 3, "only": "", "apply_url": "#"}, {"id": 5, "title": "Rigger Level 1 - Saudi Aramco Approved", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Riggers & Lifting", "min_exp": 0, "only": "", "apply_url": "#"}, {"id": 6, "title": "Tire Technician", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 5, "only": "", "apply_url": "#"}, {"id": 7, "title": "Welder", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Welders, Fitters & Fabricators", "min_exp": 3, "only": "", "apply_url": "#"}, {"id": 8, "title": "Senior HSE Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "HSE & Safety", "min_exp": 0, "only": "", "apply_url": "#"}, {"id": 9, "title": "Instrumentation Engineer - QA", "company": "Saipem", "city": "Doha", "country": "Qatar", "category": "Engineers", "min_exp": 5, "only": "", "apply_url": "#"}, {"id": 10, "title": "Divemaster", "company": "Red Sea Global", "city": "Red Sea", "country": "Saudi Arabia", "category": "Hospitality, Tourism & Marine", "min_exp": 0, "only": "", "apply_url": "#"}, {"id": 11, "title": "Document Controller - alfanar Electric", "company": "Alfanar", "city": "Dubai", "country": "United Arab Emirates", "category": "Document Control & Administration", "min_exp": 0, "only": "", "apply_url": "#"}, {"id": 12, "title": "Tire Technician Supervisor", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 3, "only": "Saudi nationals only", "apply_url": "#"}, {"id": 13, "title": "Fresh graduated Chemical Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "Engineers", "min_exp": 0, "only": "UAE citizens only", "apply_url": "#"}]};
+let D,view="jobs",f={cat:"",comp:"",country:"",q:"",cit:false,nat:""};
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ini=n=>String(n).split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
+function ago(iso){const h=Math.max(0,Math.round((Date.now()-new Date(iso))/36e5));return h<1?"just now":h===1?"1 hour ago":h+" hours ago"}
+async function load(){try{const r=await fetch("jobs.json",{cache:"no-cache"});if(!r.ok)throw 0;D=await r.json()}catch(e){D=SAMPLE;$("#demo").hidden=false}
+ $("#upd").textContent="Last updated: "+ago(D.updated);
+ const cs=new Set(D.jobs.map(j=>j.company)),ct=new Set(D.jobs.map(j=>j.country));
+ $("#stats").innerHTML="<div><b>"+D.jobs.length+"</b>open jobs</div><div><b>"+cs.size+"</b>companies</div><div><b>"+ct.size+"</b>countries</div>";draw()}
+const NAT=[["Saudi Arabia",/saudi/i,"Saudi"],["United Arab Emirates",/\buae|emirat/i,"UAE"],["Kuwait",/kuwait/i,"Kuwaiti"],["Qatar",/qatar/i,"Qatari"],["Oman",/\boman/i,"Omani"],["Bahrain",/bahrain/i,"Bahraini"]];
+const nat=j=>{const m=NAT.find(n=>n[1].test(j.only));return m?m[0]:j.country};
+function base(j){const q=f.q.toLowerCase();return (!f.country||j.country===f.country)&&(!f.cit||(j.only&&(!f.nat||nat(j)===f.nat)))&&(!q||(j.title+" "+j.company+" "+j.city+" "+j.country+" "+j.category).toLowerCase().includes(q))}
+function list(){return D.jobs.filter(j=>base(j)&&(!f.cat||j.category===f.cat)&&(!f.comp||j.company===f.comp)).sort((a,b)=>(a.only?1:0)-(b.only?1:0))}
+function card(j){return '<div class="job"><div class="top"><span class="logo">'+esc(ini(j.company))+'</span><div><h3>'+esc(j.title)+'</h3><div class="co">'+esc(j.company)+'</div></div></div>'+
+ (j.only?'<span class="only">'+esc(j.only.toUpperCase())+'</span>':'')+
+ '<div class="loc">📍 '+esc(j.city)+", "+esc(j.country)+'</div><div class="meta"><span class="tag">'+esc(j.category)+'</span>'+(j.min_exp?'<span class="tag">'+j.min_exp+'+ years</span>':'')+'</div>'+
+ '<a class="apply" href="'+esc(j.apply_url)+'" target="_blank" rel="noopener noreferrer">Apply on company site ↗</a></div>'}
+function chipsHTML(){const cn=[...new Set(D.jobs.map(j=>j.country))];
+ let h='<button class="chip'+(f.country?'':' on')+'" data-c="">All countries</button>'+cn.map(c=>'<button class="chip'+(f.country===c?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>').join("")+
+  '<button class="chip'+(f.cit?' on':'')+'" data-cit="1">Citizens only</button>';
+ if(f.cit){const q=f.q.toLowerCase(),R=D.jobs.filter(j=>j.only&&(!f.country||j.country===f.country)&&(!f.cat||j.category===f.cat)&&(!f.comp||j.company===f.comp)&&(!q||(j.title+" "+j.company+" "+j.city+" "+j.category).toLowerCase().includes(q)));
+  h+=NAT.map((n,i)=>({n,i,c:R.filter(j=>nat(j)===n[0]).length})).sort((a,b)=>((b.c>0)-(a.c>0))||a.i-b.i).map(x=>'<button class="chip'+(f.nat===x.n[0]?' on':'')+(x.c?'':' z')+'" data-nat="'+x.n[0]+'">Only for '+x.n[2]+' citizens ('+x.c+')</button>').join("")}
+ if(f.cat)h+='<button class="chip on" data-x="cat">'+esc(f.cat)+' ✕</button>';
+ if(f.comp)h+='<button class="chip on" data-x="comp">'+esc(f.comp)+' ✕</button>';
+ return h}
+function draw(){const o=$("#out");$("#chips").innerHTML=chipsHTML();
+ if(view==="jobs"){const L=list();o.innerHTML='<div class="list">'+(L.length?L.map(card).join(""):'<div class="empty">No jobs match your filters.</div>')+'</div>'}
+ else if(view==="cats"){const B=D.jobs.filter(base),all=[...CATS];D.jobs.forEach(j=>{if(!all.includes(j.category))all.push(j.category)});
+  const arr=all.map((n,i)=>({n,i,c:B.filter(j=>j.category===n).length})).sort((a,b)=>((b.c>0)-(a.c>0))||a.i-b.i);
+  o.innerHTML='<div class="grid">'+arr.map(x=>'<button class="box'+(x.c?'':' z')+'" data-cat="'+esc(x.n)+'">'+esc(x.n)+'<small>'+x.c+' open jobs</small></button>').join("")+'</div>'}
+ else{const m={};D.jobs.filter(base).forEach(j=>m[j.company]=(m[j.company]||0)+1);
+  o.innerHTML='<div class="grid">'+(Object.keys(m).length?Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([n,c])=>'<button class="box" data-co="'+esc(n)+'">'+esc(n)+'<small>'+c+' open jobs</small></button>').join(""):'<div class="empty">No companies match your filters.</div>')+'</div>'}}
+document.addEventListener("click",e=>{const t=e.target.closest("button,input");if(!t)return;
+ if(t.dataset.v){view=t.dataset.v;document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b===t));draw();return}
+ if(t.dataset.cat!==undefined){f.cat=t.dataset.cat;f.comp="";view="jobs"}
+ else if(t.dataset.co!==undefined){f.comp=t.dataset.co;f.cat="";view="jobs"}
+ else if(t.dataset.c!==undefined)f.country=t.dataset.c;
+ else if(t.dataset.x)f[t.dataset.x]="";
+ else if(t.dataset.cit!==undefined){f.cit=!f.cit;if(!f.cit)f.nat=""}else if(t.dataset.nat!==undefined)f.nat=f.nat===t.dataset.nat?"":t.dataset.nat;else return;
+ document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.v===view));draw()});
+$("#q").addEventListener("input",e=>{f.q=e.target.value;view="jobs";document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.v==="jobs"));draw()});
+load();
+</script></body></html>
