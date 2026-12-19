@@ -1,234 +1,250 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071b4d">
 <title>Jobs With Mujahid – Gulf Jobs, Direct From Company Sites</title>
-<style>body{margin:0;background:#f3f6f8}</style></head><body>
-<div id="jwm10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-#jwm10{font-family:Arial,Helvetica,sans-serif;color:#192b3b;background:#f3f6f8;line-height:1.45}
-#jwm10 *{box-sizing:border-box}
-#jwm10 .wrap{max-width:1180px;margin:auto;padding:0 18px}
-#jwm10 .top{background:#101e2c;color:#fff}
-#jwm10 .nav{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-#jwm10 .logo{font-size:17px;font-weight:900;letter-spacing:1.5px}
-#jwm10 .nav small{font-size:10px;letter-spacing:1.2px;color:#d5e0e8}
-#jwm10 .banner-area{background:#eef2f4;padding:13px 0 9px}
-#jwm10 .slider{width:100%;aspect-ratio:16/9;height:auto;max-height:none;position:relative;overflow:hidden;border-radius:13px;background:#102b4b;box-shadow:0 8px 24px #10213120}
-#jwm10 .slide{position:absolute;inset:0;display:none}
-#jwm10 .slide.active{display:block}
-#jwm10 .slide img{width:100%;height:100%;object-fit:contain;object-position:center center;display:block;background:#102b4b}
-#jwm10 .slide-fallback{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff;background:linear-gradient(120deg,#102131,#31566b);font-weight:800;letter-spacing:1px}
-#jwm10 .arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);border:0;border-radius:50%;width:36px;height:36px;background:#071827aa;color:white;font-size:24px;cursor:pointer}
-#jwm10 .prev{left:10px}#jwm10 .next{right:10px}
-#jwm10 .dots{display:flex;justify-content:center;gap:7px;padding-top:9px}
-#jwm10 .dot{border:0;width:7px;height:7px;border-radius:10px;background:#b9c3ca;padding:0;cursor:pointer}
-#jwm10 .dot.active{width:22px;background:#c18a2c}
-#jwm10 .tabs{background:white;border-bottom:1px solid #e1e7eb}
-#jwm10 .tabrow{display:flex;gap:4px;overflow:auto}
-#jwm10 .tab{white-space:nowrap;border:0;border-bottom:3px solid transparent;background:none;padding:16px 17px 13px;font-size:12px;font-weight:900;letter-spacing:.5px;color:#697783;cursor:pointer}
-#jwm10 .tab.active{color:#172b3c;border-bottom-color:#d59b35}
-#jwm10 .section{padding:30px 0}
-#jwm10 h2{font-size:23px;line-height:1.2;margin:0;color:#172536}
-#jwm10 .kicker{font-size:10px;font-weight:900;letter-spacing:1.8px;color:#a97620;text-transform:uppercase;margin-bottom:6px}
-#jwm10 .head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
-#jwm10 .searchrow{display:flex;gap:8px;margin:0 0 18px}
-#jwm10 input{min-width:0;flex:1;border:1px solid #dce3e8;border-radius:8px;padding:12px;font-size:14px;background:#fff;color:#172536}
-#jwm10 button{font-family:inherit}
-#jwm10 .btn{border:0;border-radius:8px;background:#d59b35;color:#172536;padding:11px 16px;font-weight:800;cursor:pointer}
-#jwm10 .joblist{display:grid;gap:10px}
-#jwm10 .jobcard{background:#fff;border:1px solid #e1e7eb;border-radius:11px;padding:14px;display:flex;gap:12px;align-items:center;cursor:pointer}
-#jwm10 .jobcard:hover,#jwm10 .company:hover,#jwm10 .cat:hover{border-color:#d39a35;box-shadow:0 5px 18px #10213110}
-#jwm10 .companylogo{width:42px;height:42px;flex:0 0 42px;border-radius:9px;background:#edf1f4;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:12px;font-weight:900;color:#30485b}
-#jwm10 .companylogo img{width:100%;height:100%;object-fit:contain;background:white}
-#jwm10 .jobtext{min-width:0;flex:1}
-#jwm10 .jobtext strong{display:block;font-size:14px;color:#1b2e3e}
-#jwm10 .jobtext small{display:block;color:#75818b;font-size:11px;margin-top:4px}
-#jwm10 .openlabel{font-size:11px;color:#a97620;font-weight:800;white-space:nowrap}
-#jwm10 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
-#jwm10 .cat,#jwm10 .company{background:#fff;border:1px solid #e1e7eb;border-radius:11px;padding:15px;text-align:left;cursor:pointer;min-width:0}
-#jwm10 .cat strong,#jwm10 .company strong{display:block;color:#1b2e3e;font-size:14px}
-#jwm10 .cat small,#jwm10 .company small{display:block;color:#78848e;font-size:11px;margin-top:5px}
-#jwm10 .cat .subcats{display:block;color:#667582;font-size:10px;line-height:1.5;margin-top:8px;font-weight:400}
-#jwm10 .panel{display:none;background:#f8fafb;border:1px solid #e0e6eb;border-radius:12px;padding:17px;margin-top:17px}
-#jwm10 .back{border:0;background:none;color:#a36e17;font-weight:900;padding:0 0 13px;cursor:pointer}
-#jwm10 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
-#jwm10 .chip{border:1px solid #d7dfe5;background:white;border-radius:22px;padding:8px 11px;font-size:11px;cursor:pointer}
-#jwm10 .chip.active{background:#172c3d;color:#fff;border-color:#172c3d}
-#jwm10 .empty{background:white;border:1px dashed #cfd8df;border-radius:10px;padding:18px;color:#6d7984;font-size:13px}
-#jwm10 .detail{display:none;background:#fff;border:1px solid #e1e7eb;border-radius:13px;padding:20px;margin-top:18px}
-#jwm10 .detail h2{margin-bottom:7px}
-#jwm10 .detail-meta{font-size:12px;color:#6e7b86;margin-bottom:18px}
-#jwm10 .detail h3{font-size:14px;margin:18px 0 6px;color:#263b4b}
-#jwm10 .detail p{font-size:13px;white-space:pre-wrap;color:#52616d;margin:0}
-#jwm10 .apply{display:inline-block;margin-top:22px;background:#d59b35;color:#172536;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:900}
-#jwm10 .footer{background:#101e2c;color:#b8c5ce;padding:23px 0;font-size:11px;margin-top:12px}
-#jwm10 .footer strong{color:#fff;letter-spacing:1.3px}
-#jwm10 .notice{font-size:11px;color:#75818b;margin-top:12px}
-@media(max-width:700px){#jwm10 .wrap{padding:0 13px}#jwm10 .grid{grid-template-columns:1fr}#jwm10 .section{padding:24px 0}#jwm10 .tab{padding-left:12px;padding-right:12px}#jwm10 .slider{width:100%;aspect-ratio:16/9;height:auto;max-height:none}#jwm10 .nav small{display:none}#jwm10 .jobcard{padding:12px}#jwm10 .openlabel{font-size:10px}}
-
-#jwm10 [hidden]{display:none!important}
-#jwm10 .upd{background:#ffffff1f;border-radius:20px;padding:6px 12px;font-size:11px;white-space:nowrap}
-#jwm10 .tab{font-size:10.5px;padding:11px 11px 9px;letter-spacing:.3px}
-#jwm10 .chip{white-space:nowrap}#jwm10 .cat.z,#jwm10 .rowbtn.z{opacity:.5}
-#jwm10 .jobcard{box-shadow:0 1px 3px #1021310d}
-#jwm10 .jobtext strong{font-size:15px}
-#jwm10 .snip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#5d6b76;font-size:12px;margin-top:5px}
-#jwm10 .chev{font-size:24px;color:#c18a2c;flex:0 0 auto}
-#jwm10 .only{display:inline-block;margin:5px 0 1px;background:#fff1d6;color:#8a5a00;font-size:10px;font-weight:900;letter-spacing:.5px;border-radius:5px;padding:3px 8px}
-#jwm10 .cat{border-top:3px solid #d59b35}#jwm10 .cat.z{border-top-color:#cfd8df}
-#jwm10 .pill{display:inline-block;margin-top:6px;background:#fff4dc;color:#8a5a00;font-weight:800;border-radius:20px;padding:3px 9px;font-size:11px}
-#jwm10 .company{display:flex;flex-direction:column;gap:7px;align-items:flex-start}
-#jwm10 .rows{display:grid;gap:8px}
-#jwm10 .rowbtn{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;background:#fff;border:1px solid #e1e7eb;border-left:4px solid #d59b35;border-radius:10px;padding:15px;font-size:14px;font-weight:800;color:#1b2e3e;text-align:left;cursor:pointer}
-#jwm10 .rowbtn .pill{margin:0}
-#jwm10 .companylogo img{padding:3px}
-#jwm10 .detail .meta2{margin:0 0 4px;display:flex;gap:8px;flex-wrap:wrap}
-@media(max-width:700px){#jwm10 .grid{grid-template-columns:1fr 1fr}#jwm10 .cat .subcats{display:none}#jwm10 .logo{font-size:14px;letter-spacing:.8px;white-space:nowrap}#jwm10 .upd{font-size:10px;padding:5px 9px}}
-</style>
-
-<div class="top"><div class="wrap nav"><div class="logo">JOBS WITH MUJAHID</div><span class="upd" id="jwm10Upd">Loading…</span></div></div>
-
-<section class="banner-area"><div class="wrap">
- <div class="slider" id="jwm10Slider">
-  <div class="slide active"><img src="https://i.ibb.co/q3BpCcwr/file-0000000001808211a32945c7ad90d45d.png" alt="Jobs With Mujahid banner 1" onerror="this.style.display='none'"></div>
-  <div class="slide"><img src="https://i.ibb.co/pv1kxqVk/file-000000009d64821193d434abf1fd080f.png" alt="Jobs With Mujahid banner 2" onerror="this.style.display='none'"></div>
-  <div class="slide"><img src="https://i.ibb.co/JWcmpJXj/file-0000000022788211b16d87a8813b9e35.png" alt="Jobs With Mujahid banner 3" onerror="this.style.display='none'"></div>
-  <div class="slide"><img src="https://i.ibb.co/hJJpLvwg/file-0000000040d88211b58ed985b4f92911.png" alt="Jobs With Mujahid banner 4" onerror="this.style.display='none'"></div>
-  <div class="slide"><img src="https://i.ibb.co/TqWzTLhw/file-0000000078b08211b982856f860c9f1f.png" alt="Jobs With Mujahid banner 5" onerror="this.style.display='none'"></div>
-  <button class="arrow prev" id="jwm10Prev" type="button" aria-label="Previous banner">‹</button>
-  <button class="arrow next" id="jwm10Next" type="button" aria-label="Next banner">›</button>
- </div>
- <div class="dots" id="jwm10Dots"><button class="dot active" data-i="0"></button><button class="dot" data-i="1"></button><button class="dot" data-i="2"></button><button class="dot" data-i="3"></button><button class="dot" data-i="4"></button></div>
-</div></section>
-
-<div class="tabs"><div class="wrap tabrow">
- <button class="tab" data-view="category">CATEGORY WISE</button>
- <button class="tab" data-view="company">COMPANY WISE</button>
- <button class="tab" data-view="nationals">NATIONALS ONLY</button>
- <button class="tab" data-view="country">COUNTRY WISE</button>
-</div></div>
-
-<section class="section" id="jwm10ViewAll"><div class="wrap">
- <div class="head"><div><div class="kicker">Current opportunities</div><h2>All Active Jobs</h2></div></div>
- <div class="searchrow"><input id="jwm10Search" type="search" placeholder="Search job title, company, or location"><button class="btn" id="jwm10SearchBtn">SEARCH</button></div>
- <div class="empty" id="jwm10Demo" hidden style="background:#fff1d6;color:#8a5a00;border-color:#e8c97a;margin-bottom:12px">Preview mode: sample jobs are shown because jobs.json was not found next to this page.</div>
- <div class="joblist" id="jwm10AllJobs"><div class="empty">Connecting to the job feed…</div></div>
- <div class="notice" id="jwm10Count"></div>
-</div></section>
-
-<section class="section" id="jwm10ViewCategory" style="display:none"><div class="wrap">
- <div class="head"><div><div class="kicker">Explore by profession</div><h2>Browse Job Categories</h2></div></div>
- <div class="grid" id="jwm10Categories"></div>
- <div class="panel" id="jwm10CategoryPanel"><button class="back" id="jwm10CategoryBack">← ALL CATEGORIES</button><h2 id="jwm10CategoryTitle"></h2><div class="chips" id="jwm10Professions"></div><div class="joblist" id="jwm10CategoryJobs"></div></div>
-</div></section>
-
-<section class="section" id="jwm10ViewCompany" style="display:none"><div class="wrap">
- <div class="head"><div><div class="kicker">Explore employers</div><h2>Browse by Company</h2></div></div>
- <div class="grid" id="jwm10Companies"></div>
- <div class="panel" id="jwm10CompanyPanel"><button class="back" id="jwm10CompanyBack">← ALL COMPANIES</button><h2 id="jwm10CompanyTitle"></h2><div class="joblist" id="jwm10CompanyJobs"></div></div>
-</div></section>
-
-<section class="section" id="jwm10ViewNationals" style="display:none"><div class="wrap">
- <div class="head"><div><div class="kicker">Jobs reserved for citizens</div><h2>Nationals Only</h2></div></div>
- <div class="rows" id="jwm10NationalsList"></div>
- <div class="panel" id="jwm10NationalsPanel"><button class="back" id="jwm10NationalsBack">← ALL NATIONALITIES</button><h2 id="jwm10NationalsTitle"></h2><div class="joblist" id="jwm10NationalsJobs"></div></div>
-</div></section>
-<section class="section" id="jwm10ViewCountry" style="display:none"><div class="wrap">
- <div class="head"><div><div class="kicker">Explore by country</div><h2>Country Wise</h2></div></div>
- <div class="rows" id="jwm10CountryList"></div>
- <div class="panel" id="jwm10CountryPanel"><button class="back" id="jwm10CountryBack">← ALL COUNTRIES</button><h2 id="jwm10CountryTitle"></h2><div class="joblist" id="jwm10CountryJobs"></div></div>
-</div></section>
-<section class="section" id="jwm10DetailSection" style="display:none"><div class="wrap">
- <button class="back" id="jwm10DetailBack">← BACK TO JOBS</button>
- <article class="detail" id="jwm10Detail"></article>
-</div></section>
-<footer class="footer"><div class="wrap"><strong>JOBS WITH MUJAHID</strong><p>Many Employers. One Place.</p><span>Job listings are published for information. Applications are submitted directly to the original employer website.</span></div></footer>
+:root{--b1:#0a2a78;--b2:#1a5cf0;--y:#ffc21a;--y2:#ffdb5c;--ink:#0e1a3d;--mut:#5a6786;--bg:#f1f5ff;--line:#e1e8f7;--r:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;overflow-x:hidden}
+img{max-width:100%}button{font-family:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:30;background:rgba(7,25,77,.95);backdrop-filter:blur(10px);color:#fff;padding-top:env(safe-area-inset-top,0)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:58px}
+.brand{font-weight:800;letter-spacing:.6px;font-size:15px;white-space:nowrap}.brand b{color:var(--y)}
+.upd{font-size:11px;background:#ffffff1f;padding:6px 11px;border-radius:99px;white-space:nowrap;display:flex;gap:7px;align-items:center}
+.upd i{width:7px;height:7px;border-radius:50%;background:#35e08a;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #35e08a99}100%{box-shadow:0 0 0 8px #35e08a00}}
+.hero{background:linear-gradient(160deg,var(--b1),var(--b2));padding:16px 0 24px;color:#fff}
+.slider{position:relative;aspect-ratio:16/8.5;border-radius:var(--r);overflow:hidden;background:#071b4d;box-shadow:0 14px 32px #00103a88;touch-action:pan-y}
+.slide{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:opacity .9s ease,transform 6s linear}
+.slide.on{opacity:1;transform:scale(1)}.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.arr{position:absolute;top:50%;translate:0 -50%;width:36px;height:36px;border-radius:50%;border:0;background:#071b4dbb;color:#fff;font-size:20px;cursor:pointer;transition:.2s}
+.arr:hover{background:var(--y);color:#111;transform:scale(1.1)}.arr:active{transform:scale(.9)}.prev{left:10px}.next{right:10px}
+#dots{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:6px;justify-content:center}
+#dots button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#ffffff88;transition:.3s;cursor:pointer}#dots button.on{width:26px;background:var(--y)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.stats div{background:#ffffff1a;border:1px solid #ffffff2b;border-radius:14px;padding:10px 6px;text-align:center}
+.stats b{display:block;font-size:22px;line-height:1.1;color:var(--y)}.stats span{font-size:11px;opacity:.85}
+.tabs{position:sticky;top:calc(58px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--mut);font-weight:700;font-size:10.5px;letter-spacing:.4px;padding:9px 14px;border-radius:99px;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,color .2s}
+.tab:hover{transform:translateY(-2px);box-shadow:0 8px 16px #0a2a7824}.tab:active{transform:scale(.94)}
+.tab.on{background:linear-gradient(135deg,var(--y),var(--y2));color:#1a1a1a;border-color:var(--y);box-shadow:0 8px 18px #ffc21a66}
+main{padding:22px 0 10px;scroll-margin-top:120px}
+h2{margin:0 0 4px;font-size:22px;font-weight:800;letter-spacing:-.3px}.kick{font-size:11px;font-weight:700;letter-spacing:2px;color:#c78a00;text-transform:uppercase;margin-bottom:2px}
+.sub{color:var(--mut);font-size:13px;margin:0 0 14px}
+.search{display:flex;gap:8px;margin:12px 0 16px}
+.search input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;font:500 14px Poppins,sans-serif;background:#fff;transition:.2s;color:var(--ink)}
+.search input:focus{outline:0;border-color:var(--b2);box-shadow:0 0 0 4px #1a5cf022}
+.btn{border:0;background:linear-gradient(135deg,var(--y),var(--y2));color:#1a1a1a;font-weight:800;font-size:12px;letter-spacing:.5px;padding:0 20px;border-radius:14px;cursor:pointer;box-shadow:0 8px 18px #ffc21a55;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 22px #ffc21a77}.btn:active{transform:scale(.95)}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.job{display:flex;gap:13px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;cursor:pointer;box-shadow:0 2px 6px #0a2a780a;transition:transform .2s,box-shadow .25s,border-color .2s;animation:up .5s both;animation-delay:calc(var(--i,0)*45ms)}
+.job:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0a2a7822;border-color:#c9d8ff}.job:active{transform:scale(.985)}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.lg{flex:0 0 52px;width:52px;height:52px;border-radius:14px;background:#f1f5ff;border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--b1);overflow:hidden}
+.lg img{width:100%;height:100%;object-fit:contain;padding:6px}
+.jt{flex:1;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.jt strong{display:block;font-size:15px;font-weight:700;line-height:1.3}.jt small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.snip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#6b7694;font-size:12px;margin-top:5px;overflow-wrap:anywhere}
+.chev{flex:0 0 28px;height:28px;border-radius:50%;background:#fff4d1;color:#b37800;display:grid;place-items:center;font-size:18px;transition:.25s}
+.job:hover .chev{background:var(--y);color:#111;transform:translateX(3px)}
+.only{display:inline-block;margin:5px 0 0;background:#fff1d6;color:#8a5a00;font-size:10px;font-weight:800;letter-spacing:.5px;border-radius:6px;padding:3px 8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cat,.co{display:flex;flex-direction:column;gap:8px;align-items:flex-start;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:15px;cursor:pointer;color:var(--ink);box-shadow:0 2px 6px #0a2a780a;transition:transform .2s,box-shadow .25s,border-color .2s;animation:up .5s both;animation-delay:calc(var(--i,0)*30ms);min-width:0}
+.cat:hover,.co:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0a2a7822;border-color:#c9d8ff}.cat:active,.co:active{transform:scale(.97)}
+.cat strong,.co strong{font-size:13.5px;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.ic{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#e7efff,#fff4d1);display:grid;place-items:center;font-size:23px}
+.pill{display:inline-block;background:#fff4d1;color:#8a5a00;font-weight:700;font-size:11px;border-radius:99px;padding:3px 10px}
+.z{opacity:.5}.z .pill{background:#eef1f7;color:#7b86a3}
+.rows{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.row{display:flex;align-items:center;gap:12px;width:100%;background:#fff;border:1px solid var(--line);border-left:5px solid var(--y);border-radius:14px;padding:15px;font-weight:700;font-size:14px;color:var(--ink);text-align:left;cursor:pointer;transition:transform .2s,box-shadow .25s;animation:up .5s both;animation-delay:calc(var(--i,0)*40ms)}
+.row:hover{transform:translateX(5px);box-shadow:0 10px 22px #0a2a7820}.row:active{transform:scale(.98)}.row span:nth-child(2){flex:1}.row .fl{font-size:24px}
+.panel{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;animation:up .4s both}
+.back{border:0;background:#fff4d1;color:#8a5a00;font-weight:700;font-size:12px;padding:9px 14px;border-radius:99px;cursor:pointer;transition:.2s;margin-bottom:12px}.back:hover{background:var(--y);transform:translateX(-3px)}.back:active{transform:scale(.94)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:600;font-size:12px;padding:8px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--b2);transform:translateY(-2px)}.chip:active{transform:scale(.94)}.chip.on{background:var(--b1);color:#fff;border-color:var(--b1)}
+.detail{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;animation:up .4s both}
+.dh{display:flex;gap:14px;align-items:center;margin:6px 0 12px}.dh h2{font-size:19px;overflow-wrap:anywhere}
+.meta{color:var(--mut);font-size:13px;margin:8px 0 14px;overflow-wrap:anywhere}
+.desc{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:#26335a;background:#f6f8ff;border-radius:14px;padding:14px;margin:8px 0 18px}
+.apply{display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,var(--y),var(--y2));color:#1a1a1a;font-weight:800;letter-spacing:.5px;padding:15px;border-radius:14px;box-shadow:0 10px 22px #ffc21a66;transition:transform .15s,box-shadow .2s}
+.apply:hover{transform:translateY(-2px)}.apply:active{transform:scale(.97)}
+.empty{padding:22px;text-align:center;color:var(--mut);font-size:13px;border:1.5px dashed var(--line);border-radius:16px;background:#fff}
+.sk{height:96px;border-radius:var(--r);background:linear-gradient(90deg,#e8eefc 25%,#f6f9ff 50%,#e8eefc 75%);background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.demo{background:#fff1d6;color:#8a5a00;border:1px solid #e8c97a;border-radius:12px;padding:12px;font-size:12px;margin-bottom:12px}
+footer{padding:26px 0 40px;color:var(--mut);font-size:12px;text-align:center}
+[hidden]{display:none!important}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}h2{font-size:26px}}
+@media(min-width:820px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.more{grid-column:1/-1;border:1.5px dashed #b9c9f3;background:#fff;color:var(--b1);font-weight:700;font-size:13px;padding:14px;border-radius:14px;cursor:pointer;transition:.2s}.more:hover{background:#eef3ff;transform:translateY(-2px)}.more:active{transform:scale(.97)}
+.multi{display:inline-block;margin:5px 6px 0 0;background:#e7efff;color:#0a2a78;font-size:10px;font-weight:800;letter-spacing:.4px;border-radius:6px;padding:3px 8px}
+.about{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;animation:up .4s both}
+.me{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;border-radius:18px;margin:0 auto;display:block;box-shadow:0 14px 30px #0a2a7833}
+.about p{font-size:14px;color:#26335a;margin:0 0 12px}.about .chips{margin:4px 0 16px}.about .chip{cursor:default}.about .chip:hover{transform:none;border-color:var(--b1)}
+.lnk{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:14px 22px;min-height:46px}
+.li{background:#0a66c2;color:#fff;box-shadow:0 8px 18px #0a66c255}.li:hover{box-shadow:0 12px 22px #0a66c277}
+.pop{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:440px;margin:0 auto;z-index:60;background:#fff;border-radius:20px;padding:18px 18px 16px;box-shadow:0 24px 60px #0a1a4d66;border:1px solid var(--line);transform:translateY(40px);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .35s}
+.pop.in{transform:none;opacity:1}.pop .x{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;border:0;background:#eef2fb;color:#33406a;cursor:pointer;transition:.2s}.pop .x:hover{background:var(--y)}.pop .x:active{transform:scale(.9)}
+.pop .pt{font-weight:800;font-size:16px;margin:0 36px 8px 0}.pop p{font-size:13px;color:#33406a;margin:0 0 10px}.pop .ok{width:100%;padding:13px;margin-top:4px}
+@media(min-width:700px){.about{grid-template-columns:300px minmax(0,1fr)}}
+.hero{background:linear-gradient(160deg,var(--b1),var(--b2));border-radius:26px;padding:12px;margin:0 0 14px;box-shadow:0 18px 40px #0a2a7840}
+.trust{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px}.trust::-webkit-scrollbar{display:none}.trust span{flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:12px;font-weight:600;color:var(--b1)}
+.hsec{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 20px;margin-bottom:16px;box-shadow:0 4px 14px #0a2a780d;min-width:0}
+.hsec h2{font-size:20px}.hsec>p{color:#33406a;font-size:14px;margin:6px 0 16px}
+.big{font-size:58px;font-weight:800;line-height:1.05;background:linear-gradient(135deg,var(--b1),var(--b2));-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 2px}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.hg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.tile{display:flex;align-items:center;gap:10px;background:#f6f8ff;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:12px;font-weight:700;color:var(--ink);text-align:left;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 20px #0a2a781f}.tile:active{transform:scale(.96)}.tile b{display:block;font-size:19px;color:var(--b1)}.tile .fl{font-size:24px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.hsec .chips{margin:0 0 16px}
+.why{display:grid;gap:12px}.why>div{display:flex;gap:12px;align-items:flex-start;background:#f6f8ff;border-radius:16px;padding:14px}.why p{margin:0;font-size:13px;color:#26335a}.wi{font-size:24px}
+.scope{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff4d1;border:1px solid #f1d58a;color:#6b4a00;border-radius:14px;padding:10px 12px;font-size:13px;margin:0 0 14px;animation:up .3s both}
+.scope button{border:0;background:#fff;border-radius:50%;width:26px;height:26px;cursor:pointer;transition:.2s}.scope button:hover{background:var(--y);transform:rotate(90deg)}
+@media(min-width:700px){.hrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.hg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<header><div class="wrap bar"><div class="brand">JOBS <b>WITH</b> MUJAHID</div><span class="upd"><i></i><span id="upd">Loading…</span></span></div></header>
+<nav class="tabs" id="tabs"><div class="wrap"><button class="tab on" data-view="home">HOME</button><button class="tab" data-view="all">LISTINGS</button><button class="tab" data-view="category">CATEGORY WISE</button><button class="tab" data-view="company">COMPANY WISE</button><button class="tab" data-view="nationals">NATIONALS ONLY</button><button class="tab" data-view="country">COUNTRY WISE</button><button class="tab" data-view="about">ABOUT ME</button><button class="tab" data-view="contact">CONTACT</button></div></nav>
+<main class="wrap" id="app">
+<div class="demo" id="demo" hidden>Preview mode: sample jobs are shown because jobs.json was not found next to this page.</div>
+<section id="v-home">
+<div class="hero"><div class="slider" id="sl"><div class="slide on"><img src="https://i.ibb.co/q3BpCcwr/file-0000000001808211a32945c7ad90d45d.png" alt="Jobs With Mujahid" ></div><div class="slide"><img src="https://i.ibb.co/pv1kxqVk/file-000000009d64821193d434abf1fd080f.png" alt="Jobs With Mujahid" loading="lazy"></div><div class="slide"><img src="https://i.ibb.co/JWcmpJXj/file-0000000022788211b16d87a8813b9e35.png" alt="Jobs With Mujahid" loading="lazy"></div><div class="slide"><img src="https://i.ibb.co/hJJpLvwg/file-0000000040d88211b58ed985b4f92911.png" alt="Jobs With Mujahid" loading="lazy"></div><div class="slide"><img src="https://i.ibb.co/TqWzTLhw/file-0000000078b08211b982856f860c9f1f.png" alt="Jobs With Mujahid" loading="lazy"></div><button class="arr prev" aria-label="Previous">‹</button><button class="arr next" aria-label="Next">›</button><div id="dots"></div></div></div>
+<div class="trust"><span>🔗 Direct company links</span><span>🛡️ No fake listings</span><span>🕒 Updated daily</span><span>🆓 Free for everyone</span></div>
+<div class="hrow">
+<div class="hsec rv"><div class="kick">Employers</div><div class="big"><span class="cnt" id="n-co" data-to="0">0</span></div><h2>Companies in one place</h2><p>Open positions from all these companies are collected on this one portal, straight from their own career pages.</p><button class="btn" data-go="company">EXPLORE COMPANIES →</button></div>
+<div class="hsec rv"><div class="kick">Live right now</div><div class="big"><span class="cnt" id="n-jobs" data-to="0" data-suf="+">0</span></div><h2>Active job listings</h2><p>Every listing is an open position. Tap Apply and you land on the company’s own page for that job.</p><button class="btn" data-go="all">EXPLORE LISTINGS →</button></div>
 </div>
-
+<div class="hsec rv"><div class="kick">Find your profession fast</div><h2>Small, specific categories</h2><p>We did not stuff QC, safety, operators and labour into one giant “Construction” bucket. Here every trade has its own small category, so you can find your own profession quickly.</p><div class="chips" id="h-cats"></div><button class="btn" data-go="category">EXPLORE CATEGORIES →</button></div>
+<div class="hsec rv"><div class="kick">Gulf Nationals Only</div><h2>Jobs reserved for citizens</h2><p>Gulf countries keep some jobs only for their own citizens. We show them separately, so you never waste time on a job you cannot apply for.</p><div class="hg" id="h-nat"></div><button class="btn" data-go="nationals">EXPLORE NATIONALS ONLY →</button></div>
+<div class="hsec rv"><div class="kick">Why we built this</div><h2>Why Jobs With Mujahid?</h2><p>There are already many job portals, so why one more? Many companies post their jobs only on their own career pages and never on portals. And on many portals, fake agents and fraudsters also post listings.</p>
+<div class="why"><div><span class="wi">🔗</span><p><b>Genuine sources only.</b> We collect open positions only from the official career pages of real companies.</p></div><div><span class="wi">🛡️</span><p><b>No fraud, no fake listings.</b> When you tap Apply, you go straight back to the company’s own page for that position.</p></div><div><span class="wi">🕒</span><p><b>Always fresh.</b> The portal is refreshed regularly, and “Updated” at the top shows how recent the listings are.</p></div></div></div>
+<div class="hsec rv"><div class="kick">Your suggestions</div><h2>Help me make it better</h2><p>Want a company added, a category changed, or have an idea for the site? Tell me on LinkedIn.</p><a class="btn lnk li" href="https://www.linkedin.com/in/m-mujahid-asghar-4968923a2" target="_blank" rel="noopener noreferrer">SHARE YOUR SUGGESTION ON LINKEDIN ↗</a></div>
+</section>
+<section id="v-all" hidden><div class="kick">Current opportunities</div><h2>All Active Jobs</h2><p class="sub" id="count"></p>
+<div class="search"><input id="q" type="search" placeholder="Search job title, company or location" autocomplete="off"><button class="btn" id="sb">SEARCH</button></div>
+<div class="list" id="l-all"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></section>
+<div id="views"></div>
+<section id="v-about" hidden><div class="kick">Meet the person behind the site</div><h2>About Me</h2><p class="sub">Heavy equipment operator · Pakistan &amp; Saudi Arabia</p>
+<div class="about"><img class="me" src="mujahid.jpg" alt="Mujahid, heavy equipment operator, standing next to a wheel loader" loading="lazy">
+<div><p>Assalam o Alaikum! I am Mujahid, a heavy equipment operator. I have worked in Pakistan and in Saudi Arabia, and I love learning and trying new things.</p>
+<p>I can operate a wheel loader, roller compactor, skid steer and dump truck. Right now I am working on a Maaden project with Darkstone.</p>
+<p>I started Jobs With Mujahid to bring open positions from many employers into one place, so workers can find them easily.</p>
+<div class="chips"><span class="chip on">Wheel Loader</span><span class="chip on">Roller Compactor</span><span class="chip on">Skid Steer</span><span class="chip on">Dump Truck</span></div>
+<a class="btn lnk li" href="https://www.linkedin.com/in/m-mujahid-asghar-4968923a2" target="_blank" rel="noopener noreferrer">VIEW MY LINKEDIN PROFILE ↗</a></div></div></section>
+<section id="v-contact" hidden><div class="kick">Get in touch</div><h2>Contact</h2><p class="sub">Have a question, feedback, or a company you would like added to the site? Send me a message on LinkedIn.</p>
+<div class="about" style="justify-items:start"><p style="margin:0">The fastest way to reach me is LinkedIn.</p><a class="btn lnk li" href="https://www.linkedin.com/in/m-mujahid-asghar-4968923a2" target="_blank" rel="noopener noreferrer">MESSAGE ME ON LINKEDIN ↗</a></div></section>
+<section id="v-detail" hidden><button class="back" id="dback">← BACK TO JOBS</button><div class="detail" id="detail"></div></section>
+</main>
+<aside class="pop" id="pop" hidden role="dialog" aria-label="Important note"><button class="x" id="popx" aria-label="Close">✕</button>
+<div class="pt">📢 Please read</div>
+<p>Jobs With Mujahid only showcases open positions from different companies in one place. When you tap <b>Apply</b>, you go to the company’s own website to apply there.</p>
+<p>We are not responsible for any matter with any company, so please do your own research about the company before you apply. Never pay money to anyone for a job.</p>
+<button class="btn ok" id="popok">I UNDERSTAND</button></aside>
+<footer><div class="wrap">Jobs are collected from official company career pages. Positions can close at any time, so please re-check on the company site before applying.</div></footer>
 <script>
-(function(){"use strict";
-const root=document.getElementById("jwm10");if(!root||root.dataset.ready==="1")return;root.dataset.ready="1";
-const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
+(()=>{"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s??"").trim().toLowerCase();
-const CATS=[{"name": "Heavy Equipment Operators", "subcats": ["Wheel Loader", "Excavator", "Bulldozer / Dozer", "Grader", "Roller / Compactor", "Backhoe Loader", "Skid Steer", "Dump Truck / Articulated", "Crane Operator", "Boom Truck / Crane Truck", "Manlift / Boom Lift", "Forklift / Telehandler"]}, {"name": "Drivers (All Vehicles)", "subcats": ["Car & Light Vehicle", "Pickup & Service Truck", "Bus & Van", "Heavy Truck / Dump Truck", "Trailer / Lowbed", "Water Tanker", "Fuel Tanker", "Special Vehicles"]}, {"name": "Riggers & Lifting", "subcats": ["Riggers", "Banksman / Signalman", "Lifting Supervisors", "Crane Assistants"]}, {"name": "Mechanics & Equipment Maintenance", "subcats": ["Heavy Equipment Mechanics", "Mechanic Assistants", "Tire Technicians", "Auto Electricians", "Service & Lube Technicians", "Workshop Helpers"]}, {"name": "Electricians & Instrument Technicians", "subcats": ["Electricians", "Instrument Technicians", "PCST Technicians", "HVAC Technicians", "Substation & Cable Technicians"]}, {"name": "Welders, Fitters & Fabricators", "subcats": ["Welders", "Pipe Fitters", "Fabricators", "Machinists / Lathe", "Millwrights", "Boilermakers"]}, {"name": "Scaffolding, Painting & Insulation", "subcats": ["Scaffolders", "Painters", "Blasting & Coating", "Insulators", "Fireproofing"]}, {"name": "Shutdown & Industrial Services", "subcats": ["Hydrojetting", "Super Sucker Operators", "Bolt Torque", "Breathing Apparatus / N2", "Tank Cleaning"]}, {"name": "Drilling & Well Operations", "subcats": ["Drillers", "Drilling Foremen", "Drill Mechanics", "Drill & Blast", "Rigless Operations"]}, {"name": "Construction Trades", "subcats": ["Masons", "Carpenters", "Steel Fixers", "Plumbers", "Tile & Finishing", "Concrete Workers"]}, {"name": "General Labour & Helpers", "subcats": ["General Labour", "Helpers", "Truck Assistants", "Cleaners"]}, {"name": "Foremen & Supervisors", "subcats": ["Production Foremen", "Site Foremen", "Production Supervisors", "Equipment Supervisors", "Mechanical Supervisors"]}, {"name": "HSE & Safety", "subcats": ["HSE Officers", "Safety Supervisors", "WPR / Work Permit Receivers", "Fire Watchers", "Safety Trainers", "HSE Managers"]}, {"name": "QA/QC & Inspection", "subcats": ["QC Inspectors", "Welding Inspectors", "NDT Technicians", "QA/QC Engineers", "Coating Inspectors", "Civil Inspectors"]}, {"name": "Engineers", "subcats": ["Civil", "Mechanical", "Electrical", "Instrumentation", "Process", "Structural", "Piping", "Site Engineers", "Project Engineers", "Mining", "Software"]}, {"name": "Planning, Cost & Quantity Surveying", "subcats": ["Planners", "Schedulers", "Cost Controllers", "Quantity Surveyors", "Estimators", "Contracts Engineers"]}, {"name": "Surveying", "subcats": ["Land Surveyors", "Survey Technicians", "Mine Surveyors", "Geomatics"]}, {"name": "Geology & Mining Specialists", "subcats": ["Geologists", "Mining Engineers", "Geotechnical", "Mine Planners", "Exploration"]}, {"name": "Design, Drafting & BIM", "subcats": ["Draftsmen", "CAD Designers", "BIM Specialists", "Architects", "Graphic Designers"]}, {"name": "Document Control & Administration", "subcats": ["Document Controllers", "Secretaries", "Clerks", "Receptionists", "Executive Assistants", "Data Entry"]}, {"name": "HR & Training", "subcats": ["HR Officers", "Recruiters", "Trainers", "Payroll & Benefits"]}, {"name": "Finance & Accounting", "subcats": ["Accountants", "Finance Managers", "Auditors", "Treasury", "Tax"]}, {"name": "Procurement, Warehouse & Storekeeping", "subcats": ["Buyers", "Procurement Officers", "Storekeepers", "Warehouse Supervisors", "Expediters"]}, {"name": "Logistics & Fleet", "subcats": ["Logistics Coordinators", "Dispatchers", "Fleet Coordinators", "Transport Supervisors"]}, {"name": "IT & Digital", "subcats": ["Software Developers", "IT Support", "Cybersecurity", "Network", "Data & Analytics", "SAP / ERP"]}, {"name": "Sales, Marketing & Business Development", "subcats": ["Sales Engineers", "Sales Executives", "Marketing", "Business Development", "Key Accounts"]}, {"name": "Management", "subcats": ["Project Managers", "Construction Managers", "Operations Managers", "Department Heads", "Directors"]}, {"name": "Camp, Catering & Facility Services", "subcats": ["Camp Boss", "Housekeeping", "Cooks & Catering", "Facility Management", "Building Administrators"]}, {"name": "Hospitality, Tourism & Marine", "subcats": ["Divemasters", "Instructors", "Boat Captains", "Reception & Retail", "Guest Services"]}, {"name": "Education & Teaching", "subcats": ["Teachers", "School Principals", "Instructional Designers", "Industrial Trainers"]}, {"name": "Legal, Compliance & Governance", "subcats": ["Legal Counsel", "Compliance", "Governance & Risk", "Contracts Law"]}, {"name": "Medical & Healthcare", "subcats": ["Doctors", "Nurses", "Paramedics", "Medical Equipment", "Healthcare Facilitators"]}, {"name": "Security", "subcats": ["Security Supervisors", "Security Guards", "Surveillance"]}, {"name": "Other Professions", "subcats": ["Other specialist and support roles"]}];
-const SAMPLE={"updated": "2026-12-17T00:00:00+03:00", "jobs": [{"id": 0, "title": "Wheel Loader", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 1, "title": "Excavator Operator", "company": "EPSA", "city": "Turaif", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 2, "title": "Grader Operator", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 3, "title": "Crane Operator", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 4, "title": "Fuel Truck Driver", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Drivers (All Vehicles)", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 5, "title": "Rigger Level 1 - Saudi Aramco Approved", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Riggers & Lifting", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 6, "title": "Tire Technician", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 7, "title": "Welder", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Welders, Fitters & Fabricators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 8, "title": "Senior HSE Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "HSE & Safety", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 9, "title": "Instrumentation Engineer - QA", "company": "Saipem", "city": "Doha", "country": "Qatar", "category": "Engineers", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 10, "title": "Divemaster", "company": "Red Sea Global", "city": "Red Sea", "country": "Saudi Arabia", "category": "Hospitality, Tourism & Marine", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 11, "title": "Document Controller - alfanar Electric", "company": "Alfanar", "city": "Dubai", "country": "United Arab Emirates", "category": "Document Control & Administration", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 12, "title": "Tire Technician Supervisor", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 3, "only": "Saudi nationals only", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}, {"id": 13, "title": "Fresh graduated Chemical Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "Engineers", "min_exp": 0, "only": "UAE citizens only", "apply_url": "#", "description": "Responsibilities:\n- Operate the machine safely on site.\n- Carry out daily checks.\n\nRequirements:\n- Valid operator license.\n- Experience in similar projects."}], "companies": [{"name": "Test Company", "logo": "logo-alfanar.png", "url": ""}]};
-const NAT=[["Saudi Arabia",/saudi/i,"Saudi Nationals Only"],["United Arab Emirates",/\buae|emirat/i,"UAE Citizens Only"],["Kuwait",/kuwait/i,"Kuwaiti Nationals Only"],["Qatar",/qatar/i,"Qatari Nationals Only"],["Oman",/\boman/i,"Omani Nationals Only"],["Bahrain",/bahrain/i,"Bahraini Nationals Only"]];
-const GCC=["Saudi Arabia","United Arab Emirates","Qatar","Kuwait","Oman","Bahrain"];
+const CATS=[["Heavy Equipment Operators", "🚜", "Wheel Loader;Excavator;Bulldozer / Dozer;Grader;Roller / Compactor;Backhoe Loader;Skid Steer;Dump Truck / Articulated;Crane Operator;Boom Truck / Crane Truck;Manlift / Boom Lift;Forklift / Telehandler"], ["Drivers (All Vehicles)", "🚚", "Car & Light Vehicle;Pickup & Service Truck;Bus & Van;Heavy Truck / Dump Truck;Trailer / Lowbed;Water Tanker;Fuel Tanker;Special Vehicles"], ["Riggers & Lifting", "🏗️", "Riggers;Banksman / Signalman;Lifting Supervisors;Crane Assistants"], ["Mechanics & Equipment Maintenance", "🔧", "Heavy Equipment Mechanics;Mechanic Assistants;Tire Technicians;Auto Electricians;Service & Lube Technicians;Workshop Helpers"], ["Electricians & Instrument Technicians", "⚡", "Electricians;Instrument Technicians;PCST Technicians;HVAC Technicians;Substation & Cable Technicians"], ["Welders, Fitters & Fabricators", "🔥", "Welders;Pipe Fitters;Fabricators;Machinists / Lathe;Millwrights;Boilermakers"], ["Scaffolding, Painting & Insulation", "🎨", "Scaffolders;Painters;Blasting & Coating;Insulators;Fireproofing"], ["Shutdown & Industrial Services", "🏭", "Hydrojetting;Super Sucker Operators;Bolt Torque;Breathing Apparatus / N2;Tank Cleaning"], ["Drilling & Well Operations", "🛢️", "Drillers;Drilling Foremen;Drill Mechanics;Drill & Blast;Rigless Operations"], ["Construction Trades", "🧱", "Masons;Carpenters;Steel Fixers;Plumbers;Tile & Finishing;Concrete Workers"], ["General Labour & Helpers", "🦺", "General Labour;Helpers;Truck Assistants;Cleaners"], ["Foremen & Supervisors", "👷", "Production Foremen;Site Foremen;Production Supervisors;Equipment Supervisors;Mechanical Supervisors"], ["HSE & Safety", "⛑️", "HSE Officers;Safety Supervisors;WPR / Work Permit Receivers;Fire Watchers;Safety Trainers;HSE Managers"], ["QA/QC & Inspection", "🔍", "QC Inspectors;Welding Inspectors;NDT Technicians;QA/QC Engineers;Coating Inspectors;Civil Inspectors"], ["Engineers", "📐", "Civil;Mechanical;Electrical;Instrumentation;Process;Structural;Piping;Site Engineers;Project Engineers;Mining;Software"], ["Planning, Cost & Quantity Surveying", "📊", "Planners;Schedulers;Cost Controllers;Quantity Surveyors;Estimators;Contracts Engineers"], ["Surveying", "🧭", "Land Surveyors;Survey Technicians;Mine Surveyors;Geomatics"], ["Geology & Mining Specialists", "⛰️", "Geologists;Mining Engineers;Geotechnical;Mine Planners;Exploration"], ["Design, Drafting & BIM", "📏", "Draftsmen;CAD Designers;BIM Specialists;Architects;Graphic Designers"], ["Document Control & Administration", "🗂️", "Document Controllers;Secretaries;Clerks;Receptionists;Executive Assistants;Data Entry"], ["HR & Training", "🤝", "HR Officers;Recruiters;Trainers;Payroll & Benefits"], ["Finance & Accounting", "💰", "Accountants;Finance Managers;Auditors;Treasury;Tax"], ["Procurement, Warehouse & Storekeeping", "📦", "Buyers;Procurement Officers;Storekeepers;Warehouse Supervisors;Expediters"], ["Logistics & Fleet", "🚛", "Logistics Coordinators;Dispatchers;Fleet Coordinators;Transport Supervisors"], ["IT & Digital", "💻", "Software Developers;IT Support;Cybersecurity;Network;Data & Analytics;SAP / ERP"], ["Sales, Marketing & Business Development", "📈", "Sales Engineers;Sales Executives;Marketing;Business Development;Key Accounts"], ["Management", "🧑‍💼", "Project Managers;Construction Managers;Operations Managers;Department Heads;Directors"], ["Camp, Catering & Facility Services", "🍽️", "Camp Boss;Housekeeping;Cooks & Catering;Facility Management;Building Administrators"], ["Hospitality, Tourism & Marine", "🏖️", "Divemasters;Instructors;Boat Captains;Reception & Retail;Guest Services"], ["Education & Teaching", "🎓", "Teachers;School Principals;Instructional Designers;Industrial Trainers"], ["Legal, Compliance & Governance", "⚖️", "Legal Counsel;Compliance;Governance & Risk;Contracts Law"], ["Medical & Healthcare", "🩺", "Doctors;Nurses;Paramedics;Medical Equipment;Healthcare Facilitators"], ["Security", "🛡️", "Security Supervisors;Security Guards;Surveillance"], ["Other Professions", "✨", "Other specialist and support roles"]].map(([name,ic,s])=>({name,ic,subs:s.split(";")}));
+const SAMPLE={"updated": "2026-12-17T00:00:00+03:00", "jobs": [{"id": 0, "title": "Wheel Loader", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 1, "title": "Excavator Operator", "company": "EPSA", "city": "Turaif", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 2, "title": "Grader Operator", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 3, "title": "Crane Operator", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Heavy Equipment Operators", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 4, "title": "Fuel Truck Driver", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Drivers (All Vehicles)", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 5, "title": "Rigger Level 1 - Saudi Aramco Approved", "company": "ABIS", "city": "Al Jubail", "country": "Saudi Arabia", "category": "Riggers & Lifting", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 6, "title": "Tire Technician", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 7, "title": "Welder", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Welders, Fitters & Fabricators", "min_exp": 3, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 8, "title": "Senior HSE Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "HSE & Safety", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 9, "title": "Instrumentation Engineer - QA", "company": "Saipem", "city": "Doha", "country": "Qatar", "category": "Engineers", "min_exp": 5, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 10, "title": "Divemaster", "company": "Red Sea Global", "city": "Red Sea", "country": "Saudi Arabia", "category": "Hospitality, Tourism & Marine", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 11, "title": "Document Controller - alfanar Electric", "company": "Alfanar", "city": "Dubai", "country": "United Arab Emirates", "category": "Document Control & Administration", "min_exp": 0, "only": "", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 12, "title": "Tire Technician Supervisor", "company": "Jac Rijk Al-Rushaid", "city": "Ta'if", "country": "Saudi Arabia", "category": "Mechanics & Equipment Maintenance", "min_exp": 3, "only": "Saudi nationals only", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}, {"id": 13, "title": "Fresh graduated Chemical Engineer - AE", "company": "Saipem", "city": "Abu Dhabi", "country": "United Arab Emirates", "category": "Engineers", "min_exp": 0, "only": "UAE citizens only", "apply_url": "#", "description": "Responsibilities:\n- Operate safely."}], "companies": []};
+const NAT=[["Saudi Arabia",/saudi/i,"Saudi Nationals Only","🇸🇦"],["United Arab Emirates",/\buae|emirat/i,"UAE Citizens Only","🇦🇪"],["Kuwait",/kuwait/i,"Kuwaiti Nationals Only","🇰🇼"],["Qatar",/qatar/i,"Qatari Nationals Only","🇶🇦"],["Oman",/\boman/i,"Omani Nationals Only","🇴🇲"],["Bahrain",/bahrain/i,"Bahraini Nationals Only","🇧🇭"]];
+const FLAG={"Saudi Arabia":"🇸🇦","United Arab Emirates":"🇦🇪","Kuwait":"🇰🇼","Qatar":"🇶🇦","Oman":"🇴🇲","Bahrain":"🇧🇭"},GCC=Object.keys(FLAG);
 const nat=j=>{const m=NAT.find(n=>n[1].test(j.only||""));return m?m[0]:j.country};
-let D={jobs:[],companies:[],updated:""},view="all",CM={},DESC=null;
+let D={jobs:[],companies:[],updated:""},CM={},view="home",DESC=null;
 const f={q:"",cat:"",prof:"",comp:"",nat:"",ctry:""};
+const S={type:"",value:""};
+const VIEWS=["home","all","category","company","nationals","country","about","contact"];
 const ago=iso=>{const h=Math.max(0,Math.round((Date.now()-new Date(iso))/36e5));return h<1?"just now":h===1?"1 hour ago":h+" hours ago"};
 const ini=n=>String(n||"?").split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join("").toUpperCase();
-const logo=n=>{const c=CM[n],i=esc(ini(n));return c&&c.logo?'<span class="companylogo"><img src="'+esc(c.logo)+'" alt="" onerror="this.parentElement.textContent=\''+i+'\'"></span>':'<span class="companylogo">'+i+'</span>'};
-const hit=(j,p)=>j.subcategory?norm(j.subcategory)===norm(p):p.split("/").some(x=>{x=norm(x).replace(/s$/,"");return x&&norm(j.title).includes(x)});
+const logo=n=>{const c=CM[n],i=esc(ini(n));return'<span class="lg">'+(c&&c.logo?'<img src="'+esc(c.logo)+'" alt="" loading="lazy" onerror="this.parentNode.textContent=\''+i+'\'">':i)+'</span>'};
+const rx=s=>new RegExp("\\b"+s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(s|es)?\\b","i");
+const hit=(j,p)=>j.subcategory?norm(j.subcategory)===norm(p):p.split("/").some(x=>{x=x.trim();return x&&rx(x).test(j.title)});
 const loc=j=>[j.city,j.country].filter(Boolean).join(", ");
 const snip=j=>j.snippet||String(j.description||"").replace(/\s+/g," ").trim().slice(0,150);
-const card=j=>'<div class="jobcard" role="button" tabindex="0" data-job="'+D.jobs.indexOf(j)+'">'+logo(j.company)+'<span class="jobtext"><strong>'+esc(j.title)+'</strong>'+(j.only?'<span class="only">'+esc(j.only.toUpperCase())+'</span>':'')+'<small>'+esc(j.company)+' · 📍 '+esc(loc(j))+'</small>'+(snip(j)?'<span class="snip">'+esc(snip(j))+'</span>':'')+'</span><span class="chev">›</span></div>';
-const list=(t,L,msg)=>{$(t).innerHTML=L.length?L.slice().sort((a,b)=>(a.only?1:0)-(b.only?1:0)).map(card).join(""):'<div class="empty">'+msg+'</div>'};
-const byCount=a=>a.sort((x,y)=>((y.n>0)-(x.n>0))||x.i-y.i);
-function draw(){
- const J=D.jobs,q=norm(f.q);
- $("#jwm10Upd").textContent=D.updated?"Last updated: "+ago(D.updated):"Loading…";
+const card=(j,i)=>'<article class="job" style="--i:'+Math.min(i,10)+'" data-job="'+D.jobs.indexOf(j)+'" tabindex="0">'+logo(j.company)+'<div class="jt"><strong>'+esc(j.title)+'</strong><small>'+esc(j.company)+' · 📍 '+esc(loc(j))+'</small>'+(j.only?'<span class="only">'+esc(j.only.toUpperCase())+'</span>':'')+(j.openings>1?'<span class="multi">'+j.openings+' openings</span>':'')+(snip(j)?'<div class="snip">'+esc(snip(j))+'</div>':'')+'</div><span class="chev">›</span></article>';
+const scoped=j=>!S.type||(S.type==="company"?j.company===S.value:S.type==="nat"?(j.only&&nat(j)===S.value):j.country===S.value);
+const scopeLabel=()=>S.type==="nat"?(NAT.find(n=>n[0]===S.value)||[,,S.value])[2]:S.value;
+let LIM={};
+const list=(sel,L,msg)=>{const n=LIM[sel]||30,S=L.slice().sort((a,b)=>(a.only?1:0)-(b.only?1:0));$(sel).innerHTML=S.length?S.slice(0,n).map(card).join("")+(S.length>n?'<button class="more" data-more="'+sel+'">Show more ('+(S.length-n)+' left)</button>':""):'<div class="empty">'+msg+'</div>'};
+const byN=a=>a.sort((x,y)=>((y.n>0)-(x.n>0))||x.i-y.i);
+const V={category:["Browse","Category Wise","Pick your trade and see every open job in it"],company:["Employers","Company Wise","All active jobs, company by company"],nationals:["Reserved jobs","Nationals Only","Jobs only for citizens of a Gulf country"],country:["Gulf countries","Country Wise","Open jobs in every Gulf country"]};
+$("#views").innerHTML=Object.entries(V).map(([k,[a,b,c]])=>'<section id="v-'+k+'" hidden><div class="kick">'+a+'</div><h2>'+b+'</h2><p class="sub">'+c+'</p>'+(k==="category"?'<div class="scope" id="scope" hidden></div>':'')+'<div class="'+(k==="category"||k==="company"?"grid":"rows")+'" id="g-'+k+'"></div><div class="panel" id="p-'+k+'" hidden><button class="back" data-back="'+k+'">← BACK</button><h2 id="t-'+k+'"></h2><div class="chips" id="c-'+k+'"></div><div class="list" id="l-'+k+'"></div></div></section>').join("");
+function draw(){const J=D.jobs,q=norm(f.q);
+ $("#upd").textContent=D.updated?"Updated "+ago(D.updated):"Loading…";
  const A=J.filter(j=>!q||norm([j.title,j.company,j.city,j.country,j.category].join(" ")).includes(q));
- list("#jwm10AllJobs",A,"No jobs match your search.");$("#jwm10Count").textContent=A.length+" active listings";
- /* categories */
- const all=CATS.map(c=>({...c}));J.forEach(j=>{if(j.category&&!all.some(c=>c.name===j.category))all.push({name:j.category,subcats:[]})});
- $("#jwm10Categories").innerHTML=byCount(all.map((c,i)=>({c,i,n:J.filter(j=>j.category===c.name).length}))).map(x=>'<button class="cat'+(x.n?'':' z')+'" data-cat="'+esc(x.c.name)+'"><strong>'+esc(x.c.name)+'</strong><span class="pill">'+x.n+' active jobs</span>'+(x.c.subcats.length>1?'<span class="subcats">'+esc(x.c.subcats.slice(0,5).join(" · ")+(x.c.subcats.length>5?" …":""))+'</span>':'')+'</button>').join("");
- const cur=all.find(c=>c.name===f.cat);$("#jwm10CategoryPanel").style.display=cur?"block":"none";
- if(cur){$("#jwm10CategoryTitle").textContent=cur.name;const inCat=J.filter(j=>j.category===cur.name);
-  $("#jwm10Professions").innerHTML=cur.subcats.length>1?'<button class="chip'+(f.prof?'':' active')+'" data-prof="">ALL</button>'+cur.subcats.map(p=>{const n=inCat.filter(j=>hit(j,p)).length;return'<button class="chip'+(f.prof===p?' active':'')+'" data-prof="'+esc(p)+'">'+esc(p)+' ('+n+')</button>'}).join(""):"";
-  list("#jwm10CategoryJobs",inCat.filter(j=>!f.prof||hit(j,f.prof)),"No active jobs in this category right now.")}
- /* companies (admin-added companies appear even with 0 jobs) */
- const cn=[...new Set([...D.companies.map(c=>c.name),...J.map(j=>j.company)])];
- $("#jwm10Companies").innerHTML=byCount(cn.map((n,i)=>({n:J.filter(j=>j.company===n).length,i,name:n}))).map(x=>'<button class="company'+(x.n?'':' z')+'" data-co="'+esc(x.name)+'">'+logo(x.name)+'<strong>'+esc(x.name)+'</strong><span class="pill">'+x.n+' active jobs</span></button>').join("");
- $("#jwm10CompanyPanel").style.display=f.comp?"block":"none";
- if(f.comp){$("#jwm10CompanyTitle").textContent=f.comp;list("#jwm10CompanyJobs",J.filter(j=>j.company===f.comp),"No active jobs for this company right now.")}
- /* nationals only */
- $("#jwm10NationalsList").innerHTML=byCount(NAT.map((x,i)=>({x,i,n:J.filter(j=>j.only&&nat(j)===x[0]).length}))).map(o=>'<button class="rowbtn'+(o.n?'':' z')+'" data-nat="'+o.x[0]+'"><span>'+o.x[2]+'</span><span class="pill">'+o.n+' jobs</span></button>').join("");
- const nm=NAT.find(x=>x[0]===f.nat);$("#jwm10NationalsPanel").style.display=nm?"block":"none";
- if(nm){$("#jwm10NationalsTitle").textContent=nm[2];list("#jwm10NationalsJobs",J.filter(j=>j.only&&nat(j)===nm[0]),"No jobs reserved for this nationality right now.")}
- /* country wise */
- const cs=[...GCC,...[...new Set(J.map(j=>j.country).filter(c=>c&&!GCC.includes(c)))]];
- $("#jwm10CountryList").innerHTML=byCount(cs.map((c,i)=>({c,i,n:J.filter(j=>j.country===c).length}))).map(o=>'<button class="rowbtn'+(o.n?'':' z')+'" data-ctry="'+esc(o.c)+'"><span>'+esc(o.c)+'</span><span class="pill">'+o.n+' jobs</span></button>').join("");
- $("#jwm10CountryPanel").style.display=f.ctry?"block":"none";
- if(f.ctry){$("#jwm10CountryTitle").textContent=f.ctry;list("#jwm10CountryJobs",J.filter(j=>j.country===f.ctry),"No active jobs in this country right now.")}}
-const SECS=["all","category","company","nationals","country"],sid=v=>"#jwm10View"+v[0].toUpperCase()+v.slice(1);
-function setView(v){view=v;SECS.forEach(x=>$(sid(x)).style.display=x===v?"block":"none");$("#jwm10DetailSection").style.display="none";$$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view===v))}
-async function getDesc(j){if(j.description)return j.description;if(!DESC){try{const r=await fetch("descriptions.json",{cache:"no-cache"});DESC=r.ok?await r.json():{}}catch(e){DESC={}}}return DESC[j.id]||""}
-async function showDetail(j){
- SECS.forEach(x=>$(sid(x)).style.display="none");$("#jwm10DetailSection").style.display="block";const d=$("#jwm10Detail");d.style.display="block";
- const head='<div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">'+logo(j.company)+'<div><h2 style="margin:0">'+esc(j.title)+'</h2></div></div>'+(j.only?'<span class="only">'+esc(j.only.toUpperCase())+'</span>':'')+'<div class="detail-meta"><b>'+esc(j.company)+'</b> · 📍 '+esc(loc(j))+' · '+esc(j.category)+(j.min_exp?' · Minimum experience: '+esc(j.min_exp)+' years':'')+'</div>';
+ list("#l-all",A,"No jobs match your search.");$("#count").textContent=A.length+" active listings";
+ const all=CATS.map(c=>({...c}));J.forEach(j=>{if(j.category&&!all.some(c=>c.name===j.category))all.push({name:j.category,ic:"✨",subs:[]})});
+ const JS=J.filter(scoped),sc=$("#scope");sc.hidden=!S.type;if(S.type)sc.innerHTML='Showing only: <b>'+esc(scopeLabel())+'</b><button data-clear="1" aria-label="Clear filter">✕</button>';
+ $("#g-category").innerHTML=byN(all.map((c,i)=>({c,i,n:JS.filter(j=>j.category===c.name).length}))).map((x,k)=>'<button class="cat'+(x.n?'':' z')+'" style="--i:'+Math.min(k,12)+'" data-cat="'+esc(x.c.name)+'"><span class="ic">'+x.c.ic+'</span><strong>'+esc(x.c.name)+'</strong><span class="pill">'+x.n+' jobs</span></button>').join("");
+ const cur=all.find(c=>c.name===f.cat);$("#p-category").hidden=!cur;
+ if(cur){$("#t-category").textContent=cur.name;const inC=JS.filter(j=>j.category===cur.name);
+  $("#c-category").innerHTML=cur.subs.length>1?'<button class="chip'+(f.prof?'':' on')+'" data-prof="">ALL</button>'+cur.subs.map(p=>'<button class="chip'+(f.prof===p?' on':'')+'" data-prof="'+esc(p)+'">'+esc(p)+' ('+inC.filter(j=>hit(j,p)).length+')</button>').join(""):"";
+  list("#l-category",inC.filter(j=>!f.prof||hit(j,f.prof)),"No active jobs in this category right now.")}
+ const names=[...new Set([...D.companies.map(c=>c.name),...J.map(j=>j.company)])];
+ $("#g-company").innerHTML=byN(names.map((name,i)=>({name,i,n:J.filter(j=>j.company===name).length}))).map((x,k)=>'<button class="co'+(x.n?'':' z')+'" style="--i:'+Math.min(k,12)+'" data-co="'+esc(x.name)+'">'+logo(x.name)+'<strong>'+esc(x.name)+'</strong><span class="pill">'+x.n+' jobs</span></button>').join("");
+ const nr=byN(NAT.map((x,i)=>({x,i,n:J.filter(j=>j.only&&nat(j)===x[0]).length})));
+ $("#g-nationals").innerHTML=nr.map((o,k)=>'<button class="row'+(o.n?'':' z')+'" style="--i:'+k+'" data-nat="'+o.x[0]+'"><span class="fl">'+o.x[3]+'</span><span>'+o.x[2]+'</span><span class="pill">'+o.n+' jobs</span></button>').join("");
+ const cs=[...GCC,...new Set(J.map(j=>j.country).filter(c=>c&&!GCC.includes(c)))];
+ $("#g-country").innerHTML=byN(cs.map((c,i)=>({c,i,n:J.filter(j=>j.country===c).length}))).map((o,k)=>'<button class="row'+(o.n?'':' z')+'" style="--i:'+k+'" data-ctry="'+esc(o.c)+'"><span class="fl">'+(FLAG[o.c]||"🌍")+'</span><span>'+esc(o.c)+'</span><span class="pill">'+o.n+' jobs</span></button>').join("");
+ /* home */
+ const jn=J.length;$("#n-co").dataset.to=names.length;$("#n-jobs").dataset.to=jn<100?jn:Math.floor(jn/100)*100;
+ $("#h-cats").innerHTML=all.map(c=>({c,n:J.filter(j=>j.category===c.name).length})).sort((a,b)=>b.n-a.n).slice(0,8).map(x=>'<button class="chip" data-cat="'+esc(x.c.name)+'">'+x.c.ic+' '+esc(x.c.name)+' ('+x.n+')</button>').join("");
+ $("#h-nat").innerHTML=nr.map(o=>'<button class="tile'+(o.n?'':' z')+'" data-nat="'+o.x[0]+'"><span class="fl">'+o.x[3]+'</span><span><b>'+o.n+'</b>'+o.x[2]+'</span></button>').join("")}
+const fmt=n=>n.toLocaleString("en-US");
+function countTo(el){const to=+el.dataset.to||0,suf=el.dataset.suf||"",t0=performance.now();const s=n=>{const p=Math.min(1,(n-t0)/1400);el.textContent=fmt(Math.round(to*(1-Math.pow(1-p,3))))+suf;if(p<1)requestAnimationFrame(s)};requestAnimationFrame(s)}
+function startHome(){const els=$$(".cnt,.rv");if(!("IntersectionObserver" in window)){els.forEach(x=>{x.classList.add("in");if(x.classList.contains("cnt"))countTo(x)});return}
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add("in");if(e.target.classList.contains("cnt"))countTo(e.target)}}),{threshold:.25});els.forEach(x=>io.observe(x))}
+function setView(v,keep){view=v;LIM={};VIEWS.forEach(x=>$("#v-"+x).hidden=x!==v);$("#v-detail").hidden=true;$$(".tab").forEach(t=>t.classList.toggle("on",t.dataset.view===v));if(!keep)v==="home"?window.scrollTo({top:0,behavior:"smooth"}):$("#app").scrollIntoView({behavior:"smooth"})}
+const SH={};const fnv=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0};
+async function getDesc(j){if(j.description)return j.description;const n=fnv(String(j.id))%32;if(!SH[n]){try{const r=await fetch("d/"+n+".json",{cache:"no-cache"});SH[n]=r.ok?await r.json():{}}catch(e){SH[n]={}}}return SH[n][j.id]||""}
+async function showDetail(j,push=true){
+ VIEWS.forEach(x=>$("#v-"+x).hidden=true);$("#v-detail").hidden=false;
+ if(push)history.pushState({d:1},"");
+ const head='<div class="dh">'+logo(j.company)+'<h2>'+esc(j.title)+'</h2></div>'+(j.only?'<span class="only">'+esc(j.only.toUpperCase())+'</span>':'')+'<div class="meta"><b>'+esc(j.company)+'</b> · 📍 '+esc(loc(j))+' · '+esc(j.category)+(j.min_exp?' · Minimum experience: '+esc(j.min_exp)+' years':'')+'</div>';
  const btn='<a class="apply" href="'+esc(j.apply_url)+'" target="_blank" rel="noopener noreferrer">APPLY NOW ↗</a>';
- d.innerHTML=head+'<h3>Job Description</h3><p>Loading…</p>'+btn;window.scrollTo({top:root.getBoundingClientRect().top+window.scrollY,behavior:"smooth"});
- const t=await getDesc(j);d.innerHTML=head+'<h3>Job Description</h3><p>'+esc(t||"The full description is not available here. Please open the original posting using the button below.")+'</p>'+btn}
-$$(".tab").forEach(t=>t.addEventListener("click",()=>setView(view===t.dataset.view?"all":t.dataset.view)));
-$("#jwm10DetailBack").addEventListener("click",()=>setView(view));
-root.addEventListener("click",e=>{
+ $("#detail").innerHTML=head+'<div class="desc">Loading…</div>'+btn;window.scrollTo({top:0});
+ const t=await getDesc(j);$("#detail").innerHTML=head+'<div class="desc">'+esc(t||"The full description is not available here. Please open the original posting with the button below.")+'</div>'+btn}
+const closeDetail=()=>{$("#v-detail").hidden=true;setView(view,true)};
+window.addEventListener("popstate",()=>{if(!$("#v-detail").hidden)closeDetail()});
+$("#dback").onclick=()=>history.state&&history.state.d?history.back():closeDetail();
+$$(".tab").forEach(t=>t.addEventListener("click",()=>{const v=t.dataset.view;if(v==="category"){S.type="";f.cat="";f.prof=""}setView(v);draw()}));
+document.addEventListener("click",e=>{
  const jb=e.target.closest("[data-job]");if(jb){showDetail(D.jobs[+jb.dataset.job]);return}
- const t=e.target.closest("button");if(!t)return;
- if(t.dataset.cat!==undefined){f.cat=t.dataset.cat;f.prof=""}
- else if(t.dataset.prof!==undefined)f.prof=t.dataset.prof;
- else if(t.dataset.co!==undefined)f.comp=t.dataset.co;
- else if(t.dataset.nat!==undefined)f.nat=t.dataset.nat;
- else if(t.dataset.ctry!==undefined)f.ctry=t.dataset.ctry;
- else if(t.id==="jwm10CategoryBack"){f.cat="";f.prof=""}
- else if(t.id==="jwm10CompanyBack")f.comp="";
- else if(t.id==="jwm10NationalsBack")f.nat="";
- else if(t.id==="jwm10CountryBack")f.ctry="";
- else if(t.id==="jwm10SearchBtn"){draw()}
+ const t=e.target.closest("button");if(!t)return;const d=t.dataset;
+ if(d.more){LIM[d.more]=(LIM[d.more]||30)+30;draw();return}
+ if(d.go){if(d.go==="category"){S.type="";f.cat="";f.prof=""}setView(d.go);draw();return}
+ LIM={};
+ if(d.cat!==undefined){if(view!=="category"){S.type="";setView("category")}f.cat=d.cat;f.prof=""}
+ else if(d.prof!==undefined)f.prof=d.prof;
+ else if(d.co!==undefined){S.type="company";S.value=d.co;f.cat="";f.prof="";setView("category")}
+ else if(d.nat!==undefined){S.type="nat";S.value=d.nat;f.cat="";f.prof="";setView("category")}
+ else if(d.ctry!==undefined){S.type="country";S.value=d.ctry;f.cat="";f.prof="";setView("category")}
+ else if(d.clear){S.type="";f.cat="";f.prof=""}
+ else if(d.back==="category"){f.cat="";f.prof=""}
  else return;
- draw();
- const p=t.dataset.cat!==undefined?"Category":t.dataset.co!==undefined?"Company":t.dataset.nat!==undefined?"Nationals":t.dataset.ctry!==undefined?"Country":"";
- if(p)$("#jwm10"+p+"Panel").scrollIntoView({behavior:"smooth",block:"start"})});
-root.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset&&e.target.dataset.job)showDetail(D.jobs[+e.target.dataset.job])});
-$("#jwm10Search").addEventListener("input",e=>{f.q=e.target.value;draw()});
-const sl=$$(".slide"),dots=$$(".dot");let si=0,st;
-const go=i=>{si=(i+sl.length)%sl.length;sl.forEach((s,k)=>s.classList.toggle("active",k===si));dots.forEach((d,k)=>d.classList.toggle("active",k===si))};
-const auto=()=>{clearInterval(st);st=setInterval(()=>go(si+1),5000)};
-$("#jwm10Prev").onclick=()=>{go(si-1);auto()};$("#jwm10Next").onclick=()=>{go(si+1);auto()};dots.forEach(d=>d.onclick=()=>{go(+d.dataset.i);auto()});auto();
-(async()=>{try{const r=await fetch("jobs.json",{cache:"no-cache"});if(!r.ok)throw 0;D=await r.json()}catch(e){D=SAMPLE;$("#jwm10Demo").hidden=false}
+ draw();if(d.cat!==undefined&&!$("#p-category").hidden)$("#p-category").scrollIntoView({behavior:"smooth",block:"start"})});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset&&e.target.dataset.job)showDetail(D.jobs[+e.target.dataset.job])});
+$("#q").addEventListener("input",e=>{f.q=e.target.value;LIM={};draw()});
+const sl=$$(".slide"),dg=$("#dots");sl.forEach((_,k)=>dg.insertAdjacentHTML("beforeend",'<button data-i="'+k+'" aria-label="Slide '+(k+1)+'"></button>'));
+let si=0,st;const go=i=>{si=(i+sl.length)%sl.length;sl.forEach((s,k)=>s.classList.toggle("on",k===si));[...dg.children].forEach((d,k)=>d.classList.toggle("on",k===si))};
+const auto=()=>{clearInterval(st);st=setInterval(()=>go(si+1),5000)};go(0);auto();
+$(".prev").onclick=()=>{go(si-1);auto()};$(".next").onclick=()=>{go(si+1);auto()};dg.onclick=e=>{const b=e.target.closest("button");if(b){go(+b.dataset.i);auto()}};
+let tx=0;$("#sl").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});$("#sl").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){go(si+(d<0?1:-1));auto()}});
+const count=(el,to)=>{const t0=performance.now();const s=n=>{const p=Math.min(1,(n-t0)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)};requestAnimationFrame(s)};
+const POP=$("#pop"),seen=()=>{try{return sessionStorage.getItem("noteSeen")}catch(e){return 1}};
+const closePop=()=>{POP.classList.remove("in");setTimeout(()=>POP.hidden=true,350);try{sessionStorage.setItem("noteSeen","1")}catch(e){}};
+setTimeout(()=>{if(!seen()){POP.hidden=false;requestAnimationFrame(()=>POP.classList.add("in"))}},window.POP_MS||30000);
+$("#popx").onclick=$("#popok").onclick=closePop;document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!POP.hidden)closePop()});
+(async()=>{try{const r=await fetch("jobs.json",{cache:"no-cache"});if(!r.ok)throw 0;D=await r.json()}catch(e){D=SAMPLE;$("#demo").hidden=false}
  D.companies=D.companies||[];D.companies.forEach(c=>CM[c.name]=c);
- D.jobs=(D.jobs||[]).map(j=>({...j,only:j.only||"",city:j.city||"",country:j.country||"",category:j.category||"Other Professions"}));draw()})();
+ D.jobs=(D.jobs||[]).map(j=>({...j,only:j.only||"",city:j.city||"",country:j.country||"",category:j.category||"Other Professions"}));
+ draw();startHome()})();
 })();
-</script>
-</body></html>
+</script></body></html>
